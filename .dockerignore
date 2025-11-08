@@ -1,0 +1,83 @@
+# Dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist
+build
+.next
+out
+
+# Logs
+logs
+*.log
+
+# Testing
+coverage
+.nyc_output
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+!README.md
+
+# CI/CD
+.github
+
+# Development files
+*.test.ts
+*.test.js
+*.spec.ts
+*.spec.js
+__tests__
+tests
+
+# Database
+*.sqlite
+*.db
+database.sqlite
+
+# Uploads and temp files
+uploads/*
+temp/*
+tmp/*
+
+# Backup files
+backups
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Kubernetes
+k8s
+
+# Monitoring
+monitoring
+
+# Scripts (except necessary ones)
+scripts/*.sh

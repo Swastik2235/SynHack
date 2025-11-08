@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: vnit-config
+  namespace: vnit-grievance
+data:
+  NODE_ENV: "production"
+  API_VERSION: "v1"
+  PORT: "3001"
+  DB_HOST: "postgres-service"
+  DB_PORT: "5432"
+  REDIS_HOST: "redis-service"
+  REDIS_PORT: "6379"
+  CORS_ORIGIN: "https://vnitgriefance.com"
+  LOG_LEVEL: "info"

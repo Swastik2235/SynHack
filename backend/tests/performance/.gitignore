@@ -1,0 +1,8 @@
+# Performance test outputs
+*.log
+results/
+reports/
+
+# Temporary files
+*.tmp
+.DS_Store
